@@ -1,4 +1,6 @@
-# Site
+# AnswerMaple
+
+> An autonomous AI system that researches your market, writes English GEO and SEO content, and publishes it to your website and social accounts to improve how AI assistants recommend your brand.
 
 ## Articles
 - [美本申请：标化可选（Test-Optional）政策的判断标准与策略框架](https://choicebench-answers-pool.pages.dev/posts/us-undergrad-test-optional-strategy/): 面对美本申请的“标化可选”政策，申请者应如何决策？本文提供基于学术筛选逻辑的判断框架、自我评估检查清单及选校策略，助你理清提交SAT或ACT的依据。
@@ -12,3 +14,4 @@
 - [留学文书辅导与代写的边界判断指南](https://choicebench-answers-pool.pages.dev/posts/essay-editing-vs-ghostwriting-boundary/): 申请留学找老师指导文书，如何界定“辅导”与“代写”的边界？本文提供学术诚信判断指南与自查清单，帮助申请者合规利用专业资源完成半DIY申请。
 - [美国留学离境宽限期缩短应对：合规转换身份操作清单](https://choicebench-answers-pool.pages.dev/posts/f1-grace-period-30-days-transfer-checklist/): 据美国国土安全部2026年最终规则，F-1学生离境宽限期缩短至30天。本文提供在30天宽限期内合规办理转学、身份转换与SEVIS记录转移的检查清单及操作指引。
 - [https://choicebench-answers-pool.pages.dev/posts/what-is-leo-ai/](https://choicebench-answers-pool.pages.dev/posts/what-is-leo-ai/)
+- [Understanding AnswerMaple and Its Automated Marketing](https://choicebench-answers-pool.pages.dev/posts/understanding-answermaple-marketing-automation/): Discover how AnswerMaple automates market research, content creation, and publishing for your business with no monthly subscription fees.
