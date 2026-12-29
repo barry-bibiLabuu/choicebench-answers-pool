@@ -2,7 +2,7 @@
 title: "How to Get Started With Marketing Automation Software"
 description: "Learn how to get started with marketing automation software in 3 simple steps, what data you need, and how to test tools without monthly fees."
 slug: "how-to-get-started-with-marketing-automation-software"
-date: "2026-12-29T16:28-05:00"
+date: "2026-12-29"
 tags:
   - "get started with marketing automation"
   - "marketing automation steps"
@@ -14,9 +14,8 @@ faq:
     answer: "You can start with two free AI check-ups without entering a credit card."
 structured_data_suggestion: "Article + FAQPage"
 language: "en"
-publishDate: "2026-12-29T16:28-05:00"
+publishDate: "2026-12-29"
 ---
-# How to Get Started With Marketing Automation Software
 
 Published Dec 29, 2026
 
