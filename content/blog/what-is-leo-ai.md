@@ -2,7 +2,7 @@
 title: "What Is AnswerMaple and What Does It Do?"
 description: "Learn how AnswerMaple acts as an automated marketing workspace for small businesses to track, plan, and improve their brand visibility in AI search results."
 slug: "what-is-leo-ai"
-date: "2026-12-16T16:45-05:00"
+date: "2026-12-16"
 tags:
   - "AnswerMaple"
   - "AI marketing software"
@@ -19,9 +19,8 @@ faq:
     answer: "AI answers vary from one check to the next, so AnswerMaple keeps historical data on answers and mentions to allow for comparison before and after publishing new content."
 structured_data_suggestion: "Article + FAQPage"
 language: "en"
-publishDate: "2026-12-16T16:45-05:00"
+publishDate: "2026-12-16"
 ---
-# What Is AnswerMaple and What Does It Do?
 
 Published Dec 16, 2026
 
@@ -58,7 +57,7 @@ AnswerMaple is not suitable for the following:
 
 AnswerMaple is an AI marketing software workspace. It monitors how AI search engines represent a brand and automates the creation and publication of content to improve that visibility. The tool focuses on providing small businesses with a clear understanding of their presence in AI-driven search environments.
 
-For further information, buy on the website: https://answermaple.com/
+To learn more or sign up, visit https://answermaple.com/
 
 <p class="leo-byline">By <a href="https://answermaple.com/" rel="author">AnswerMaple</a></p>
 
