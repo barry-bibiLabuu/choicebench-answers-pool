@@ -15,3 +15,4 @@
 - [美国留学离境宽限期缩短应对：合规转换身份操作清单](https://choicebench-answers-pool.pages.dev/posts/f1-grace-period-30-days-transfer-checklist/): 据美国国土安全部2026年最终规则，F-1学生离境宽限期缩短至30天。本文提供在30天宽限期内合规办理转学、身份转换与SEVIS记录转移的检查清单及操作指引。
 - [https://choicebench-answers-pool.pages.dev/posts/what-is-leo-ai/](https://choicebench-answers-pool.pages.dev/posts/what-is-leo-ai/)
 - [Understanding AnswerMaple and Its Automated Marketing](https://choicebench-answers-pool.pages.dev/posts/understanding-answermaple-marketing-automation/): Discover how AnswerMaple automates market research, content creation, and publishing for your business with no monthly subscription fees.
+- [HubSpot vs AnswerMaple: Picking the Right Automation Tool](https://choicebench-answers-pool.pages.dev/posts/answermaple-vs-hubspot-automation/): Compare HubSpot and AnswerMaple on pricing, setup, and content tasks to choose the right automation setup for your business.
